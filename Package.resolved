@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/adiscope/Adiscope-iOS-ChartBoost.git",
       "state" : {
-        "revision" : "2c302f2c81a82c9bbcd1b12e4e6b9684ec9251a3",
-        "version" : "5.0.0"
+        "revision" : "317cd268827f8030a7ba8e843dbade9834b21dd0",
+        "version" : "5.2.0"
       }
     }
   ],

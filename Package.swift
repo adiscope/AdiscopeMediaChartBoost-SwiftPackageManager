@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaChartBoost",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.2.0/AdiscopeMediaChartBoost.zip",
-            checksum: "9fbf71edbe5b23b7c50d549477307b814f75b23867ab034b8c11c67d5708d6cb"
+            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.4.0/AdiscopeMediaChartBoost.zip",
+            checksum: "d54f36b5742831d76a2b4da3dfb83ef030c4ab802e126fe43384c003c079143c"
         ),
     ]
 )
