@@ -5,28 +5,28 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeMediaChartBoost",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeMediaChartBoost",
             targets: ["AdiscopeMediaChartBoostTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/adiscope/Adiscope-iOS-ChartBoost.git", exact: "5.2.0"),
+        .package(url: "https://github.com/ChartBoost/chartboost-monetization-ios-sdk.git", exact: "9.14.2"),
     ],
     targets: [
         .target(
             name: "AdiscopeMediaChartBoostTarget",
             dependencies: [
                 .target(name: "AdiscopeMediaChartBoost"),
-                .product(name: "AdiscopeWithChartBoost", package: "Adiscope-iOS-ChartBoost"),
+                .product(name: "ChartboostSDK", package: "chartboost-monetization-ios-sdk"),
             ],
             path: "Sources"
         ),
         .binaryTarget(
             name: "AdiscopeMediaChartBoost",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.4.0/AdiscopeMediaChartBoost.zip",
-            checksum: "d54f36b5742831d76a2b4da3dfb83ef030c4ab802e126fe43384c003c079143c"
+            url: "https://github.com/adiscope/AdiscopeMediaChartBoost-SwiftPackageManager/releases/download/5.7.0-rc.1/AdiscopeMediaChartBoost.xcframework.zip",
+            checksum: "d264bdea8220a54072605eb4d2cca85bd17381c5a94c5cfe11344be732fe2682"
         ),
     ]
 )
